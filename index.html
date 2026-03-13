@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Qingyang Web Nav</title>
+  <style>
+    :root{--bg:#0b0d12;--card:#121826;--text:#e8eefc;--muted:#9fb0d0;--line:#1f2a44;--accent:#6ea8fe}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#0b0d12,#0b1020);color:var(--text)}
+    .wrap{max-width:980px;margin:28px auto;padding:0 16px}
+    h1{font-size:24px;margin:8px 0 6px}
+    p{margin:0 0 18px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+    .card{border:1px solid var(--line);background:rgba(18,24,38,.9);border-radius:14px;padding:14px 14px 12px}
+    .card a{color:var(--text);text-decoration:none;display:block}
+    .title{font-weight:700;margin-bottom:6px}
+    .desc{color:var(--muted);font-size:13px;line-height:1.35}
+    .url{margin-top:10px;font-size:12px;color:var(--accent);word-break:break-all}
+    .sec{margin:18px 0 10px;font-size:14px;color:#c9d6f5;font-weight:700}
+    .foot{margin:22px 0 8px;color:var(--muted);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>网站导航｜qingyang.ai</h1>
+    <p>收录本机网关（docker-nginx-1）当前对外提供的站点入口。</p>
+
+    <div class="sec">AI / 工具</div>
+    <div class="grid">
+      <div class="card"><a href="https://openwebui.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">OpenWebUI</div>
+        <div class="desc">大模型聊天与管理界面（3001）。</div>
+        <div class="url">https://openwebui.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://tts.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">TTS Web</div>
+        <div class="desc">语音合成相关能力入口（9520）。</div>
+        <div class="url">https://tts.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://cliproxy.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">CLIProxy（主）</div>
+        <div class="desc">CLIProxyAPI 主实例（8317）。</div>
+        <div class="url">https://cliproxy.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://cliproxy2.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">CLIProxy（副）</div>
+        <div class="desc">CLIProxyAPI 第二实例（8318）。</div>
+        <div class="url">https://cliproxy2.qingyang.ai</div>
+      </a></div>
+    </div>
+
+    <div class="sec">内容 / 资讯</div>
+    <div class="grid">
+      <div class="card"><a href="https://blog.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Qingyang Blog</div>
+        <div class="desc">博客站点主入口（网关反代 10000，含限流）。</div>
+        <div class="url">https://blog.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://news.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">TrendRadar</div>
+        <div class="desc">科技资讯聚合与分析（news.qingyang.ai）。</div>
+        <div class="url">https://news.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://mdd.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Doocs MD（mdd）</div>
+        <div class="desc">Markdown 文档渲染/预览（8800）。</div>
+        <div class="url">https://mdd.qingyang.ai</div>
+      </a></div>
+    </div>
+
+    <div class="sec">文件 / 管理</div>
+    <div class="grid">
+      <div class="card"><a href="https://files.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Files 分发</div>
+        <div class="desc">私有文件上传与 Token 下载；管理端 BasicAuth。</div>
+        <div class="url">https://files.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://anti.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">AntiGravity Manager</div>
+        <div class="desc">反代到 antigravity-manager 后台（CF Flexible 兼容）。</div>
+        <div class="url">https://anti.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://api.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Blog API / Backend</div>
+        <div class="desc">博客后端接口入口（反代 10000）。</div>
+        <div class="url">https://api.qingyang.ai</div>
+      </a></div>
+    </div>
+
+    <div class="sec">静态小站</div>
+    <div class="grid">
+      <div class="card"><a href="https://time.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">WebClock</div>
+        <div class="desc">时间/时钟（静态站点）。</div>
+        <div class="url">https://time.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://tianqi.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Tianqi</div>
+        <div class="desc">天气静态页。</div>
+        <div class="url">https://tianqi.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://interview.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Interview</div>
+        <div class="desc">面试相关静态站点。</div>
+        <div class="url">https://interview.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://love.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Love</div>
+        <div class="desc">静态页。</div>
+        <div class="url">https://love.qingyang.ai</div>
+      </a></div>
+
+      <div class="card"><a href="https://love214.qingyang.ai" target="_blank" rel="noopener">
+        <div class="title">Love214</div>
+        <div class="desc">静态页。</div>
+        <div class="url">https://love214.qingyang.ai</div>
+      </a></div>
+    </div>
+
+    <div class="foot">Last updated: 2026-03-13 • Generated by YunLing</div>
+  </div>
+</body>
+</html>
